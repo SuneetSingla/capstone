@@ -1,0 +1,81 @@
+2026-09-24 05:22:18,645 INFO command line: train_quality.py
+2026-09-24 05:22:19,388 INFO environment: {"python": "3.11.9", "platform": "Windows-10-10.0.26200-SP0", "torch": "2.11.0+cu128", "numpy": "2.4.6", "pandas": "3.0.3", "sklearn": "1.8.0", "cuda_available": true, "device": "cuda", "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"}
+2026-09-24 05:22:19,409 INFO dropping contaminated rep row 285 (s2/e8 label=fast, 11.16 s): rest after the fast block plus start of a stray movement (11.2 s), not a rep
+2026-09-24 05:22:19,410 INFO dropping contaminated rep row 286 (s2/e8 label=fast, 6.28 s): stray movement after the fast block (6.3 s), not a rep
+2026-09-24 05:22:19,411 INFO dropping contaminated rep row 316 (s3/e1 label=low_amp, 1.60 s): small bump between reps (1.6 s, range 0.8 vs ~4.5), not a rep
+2026-09-24 05:22:19,413 INFO dropping contaminated rep row 321 (s3/e1 label=low_amp, 1.76 s): small bump between reps (1.8 s, range 0.9 vs ~4.5), not a rep
+2026-09-24 05:22:19,417 INFO reps after exclusion: 710 (dropped 4); class counts [239, 236, 235]; suspect 0
+2026-09-24 05:22:19,427 INFO trainable parameters: 82667
+2026-09-24 05:22:19,441 INFO seed 42 fold 1: train=['s2', 's3', 's5'] val=s4 test=s1  reps train/val/test = 414/149/147
+2026-09-24 05:22:34,520 INFO seed 42 fold 1 (s1): all-reps acc=0.456 macroF1=0.447 | non-suspect acc=0.456 macroF1=0.447 | per-class F1 [0.364, 0.531, 0.446] | best epoch 4
+2026-09-24 05:22:34,524 INFO seed 42 fold 2: train=['s1', 's3', 's5'] val=s4 test=s2  reps train/val/test = 414/149/147
+2026-09-24 05:22:58,461 INFO seed 42 fold 2 (s2): all-reps acc=0.653 macroF1=0.644 | non-suspect acc=0.653 macroF1=0.644 | per-class F1 [0.68, 0.557, 0.696] | best epoch 10
+2026-09-24 05:22:58,467 INFO seed 42 fold 3: train=['s1', 's2', 's4'] val=s5 test=s3  reps train/val/test = 443/150/117
+2026-09-24 05:23:26,815 INFO seed 42 fold 3 (s3): all-reps acc=0.658 macroF1=0.661 | non-suspect acc=0.658 macroF1=0.661 | per-class F1 [0.677, 0.655, 0.649] | best epoch 17
+2026-09-24 05:23:26,817 INFO seed 42 fold 4: train=['s1', 's2', 's5'] val=s3 test=s4  reps train/val/test = 444/117/149
+2026-09-24 05:23:37,981 INFO seed 42 fold 4 (s4): all-reps acc=0.765 macroF1=0.761 | non-suspect acc=0.765 macroF1=0.761 | per-class F1 [0.8, 0.607, 0.876] | best epoch 11
+2026-09-24 05:23:37,983 INFO seed 42 fold 5: train=['s2', 's3', 's4'] val=s1 test=s5  reps train/val/test = 413/147/150
+2026-09-24 05:23:43,922 INFO seed 42 fold 5 (s5): all-reps acc=0.660 macroF1=0.633 | non-suspect acc=0.660 macroF1=0.633 | per-class F1 [0.479, 0.653, 0.766] | best epoch 4
+2026-09-24 05:23:43,947 INFO seed 42 pooled: all-reps macroF1=0.634 acc=0.638 | non-suspect macroF1=0.634 | per-exercise macroF1 {'e1': 0.516, 'e3': 0.535, 'e4': 0.623, 'e6': 0.861, 'e8': 0.59}
+2026-09-24 05:23:43,950 INFO seed 43 fold 1: train=['s2', 's3', 's5'] val=s4 test=s1  reps train/val/test = 414/149/147
+2026-09-24 05:23:49,498 INFO seed 43 fold 1 (s1): all-reps acc=0.537 macroF1=0.502 | non-suspect acc=0.537 macroF1=0.502 | per-class F1 [0.559, 0.333, 0.613] | best epoch 3
+2026-09-24 05:23:49,499 INFO seed 43 fold 2: train=['s1', 's3', 's4'] val=s5 test=s2  reps train/val/test = 413/150/147
+2026-09-24 05:23:56,609 INFO seed 43 fold 2 (s2): all-reps acc=0.707 macroF1=0.708 | non-suspect acc=0.707 macroF1=0.708 | per-class F1 [0.792, 0.667, 0.667] | best epoch 7
+2026-09-24 05:23:56,610 INFO seed 43 fold 3: train=['s1', 's2', 's5'] val=s4 test=s3  reps train/val/test = 444/149/117
+2026-09-24 05:24:04,807 INFO seed 43 fold 3 (s3): all-reps acc=0.675 macroF1=0.666 | non-suspect acc=0.675 macroF1=0.666 | per-class F1 [0.613, 0.625, 0.761] | best epoch 8
+2026-09-24 05:24:04,808 INFO seed 43 fold 4: train=['s2', 's3', 's5'] val=s1 test=s4  reps train/val/test = 414/147/149
+2026-09-24 05:24:10,320 INFO seed 43 fold 4 (s4): all-reps acc=0.383 macroF1=0.337 | non-suspect acc=0.383 macroF1=0.337 | per-class F1 [0.524, 0.212, 0.276] | best epoch 3
+2026-09-24 05:24:10,322 INFO seed 43 fold 5: train=['s2', 's3', 's4'] val=s1 test=s5  reps train/val/test = 413/147/150
+2026-09-24 05:24:16,249 INFO seed 43 fold 5 (s5): all-reps acc=0.567 macroF1=0.525 | non-suspect acc=0.567 macroF1=0.525 | per-class F1 [0.535, 0.676, 0.364] | best epoch 4
+2026-09-24 05:24:16,279 INFO seed 43 pooled: all-reps macroF1=0.569 acc=0.569 | non-suspect macroF1=0.569 | per-exercise macroF1 {'e1': 0.54, 'e3': 0.484, 'e4': 0.512, 'e6': 0.747, 'e8': 0.541}
+2026-09-24 05:24:16,280 INFO seed 44 fold 1: train=['s2', 's3', 's4'] val=s5 test=s1  reps train/val/test = 413/150/147
+2026-09-24 05:24:25,912 INFO seed 44 fold 1 (s1): all-reps acc=0.578 macroF1=0.535 | non-suspect acc=0.578 macroF1=0.535 | per-class F1 [0.659, 0.305, 0.639] | best epoch 11
+2026-09-24 05:24:25,913 INFO seed 44 fold 2: train=['s1', 's3', 's5'] val=s4 test=s2  reps train/val/test = 414/149/147
+2026-09-24 05:24:32,902 INFO seed 44 fold 2 (s2): all-reps acc=0.497 macroF1=0.406 | non-suspect acc=0.497 macroF1=0.406 | per-class F1 [0.584, 0.04, 0.594] | best epoch 4
+2026-09-24 05:24:32,903 INFO seed 44 fold 3: train=['s2', 's4', 's5'] val=s1 test=s3  reps train/val/test = 446/147/117
+2026-09-24 05:24:40,411 INFO seed 44 fold 3 (s3): all-reps acc=0.744 macroF1=0.745 | non-suspect acc=0.744 macroF1=0.745 | per-class F1 [0.697, 0.8, 0.738] | best epoch 4
+2026-09-24 05:24:40,412 INFO seed 44 fold 4: train=['s2', 's3', 's5'] val=s1 test=s4  reps train/val/test = 414/147/149
+2026-09-24 05:24:47,242 INFO seed 44 fold 4 (s4): all-reps acc=0.537 macroF1=0.518 | non-suspect acc=0.537 macroF1=0.518 | per-class F1 [0.567, 0.413, 0.574] | best epoch 4
+2026-09-24 05:24:47,244 INFO seed 44 fold 5: train=['s2', 's3', 's4'] val=s1 test=s5  reps train/val/test = 413/147/150
+2026-09-24 05:24:52,812 INFO seed 44 fold 5 (s5): all-reps acc=0.600 macroF1=0.588 | non-suspect acc=0.600 macroF1=0.588 | per-class F1 [0.345, 0.691, 0.727] | best epoch 3
+2026-09-24 05:24:52,839 INFO seed 44 pooled: all-reps macroF1=0.575 acc=0.585 | non-suspect macroF1=0.575 | per-exercise macroF1 {'e1': 0.705, 'e3': 0.4, 'e4': 0.49, 'e6': 0.747, 'e8': 0.482}
+2026-09-24 05:24:52,855 INFO ==================== QUALITY RESULTS (quality_tcn_group) ====================
+2026-09-24 05:24:52,855 INFO all        accuracy ~59.7% +/- 3.0, macro-F1 ~59.3% +/- 2.9 over 3 seeds x 5 LOSO folds
+2026-09-24 05:24:52,856 INFO all        per-class F1: {'correct': '59.8+/-2.7', 'fast': '55.3+/-3.4', 'low_amp': '62.7+/-4.8'}
+2026-09-24 05:24:52,856 INFO nonsuspect accuracy ~59.7% +/- 3.0, macro-F1 ~59.3% +/- 2.9 over 3 seeds x 5 LOSO folds
+2026-09-24 05:24:52,856 INFO nonsuspect per-class F1: {'correct': '59.8+/-2.7', 'fast': '55.3+/-3.4', 'low_amp': '62.7+/-4.8'}
+2026-09-24 05:24:52,856 INFO per-exercise macro-F1 (mean+/-std over seeds): {'e1': '58.7+/-8.4', 'e3': '47.3+/-5.6', 'e4': '54.2+/-5.8', 'e6': '78.5+/-5.4', 'e8': '53.8+/-4.4'}
+2026-09-24 05:24:52,856 INFO per-subject macro-F1: {'s1': '49.4+/-3.6', 's2': '58.6+/-13.0', 's3': '69.1+/-3.9', 's4': '53.9+/-17.4', 's5': '58.2+/-4.4'}
+2026-09-24 05:24:52,857 INFO baseline comparison: {
+ "tcn_pooled_exercise_conditioned": {
+  "macro_f1_mean": 0.5926221407703997,
+  "macro_f1_std_over_seeds": 0.029258953257991497,
+  "accuracy_mean": 0.5971830985915493
+ },
+ "threshold_2feat": {
+  "macro_f1_mean": 0.6671969201935011,
+  "macro_f1_std_over_seeds": 0.0,
+  "accuracy_mean": 0.6732394366197183,
+  "note": "logistic regression on [log duration, log acc range]; fit on training subjects only; deterministic"
+ },
+ "threshold_feat_exercise": {
+  "macro_f1_mean": 0.6700545357509174,
+  "macro_f1_std_over_seeds": 0.0,
+  "accuracy_mean": 0.6704225352112676,
+  "note": "logistic regression on [log duration, log acc range, log gyr range] + exercise one-hot; fit on training subjects only; deterministic"
+ },
+ "dtw_subject_templates": {
+  "macro_f1_mean": 0.598964496364497,
+  "macro_f1_std_over_seeds": 0.0,
+  "accuracy_mean": 0.6422535211267606,
+  "note": "published protocol: 1-NN DTW to the held-out subject's OWN 3 typed templates (subject-calibrated, NOT subject-independent)"
+ },
+ "dtw_loso_templates": {
+  "macro_f1_mean": 0.521143814004426,
+  "macro_f1_std_over_seeds": 0.0,
+  "accuracy_mean": 0.5507042253521127,
+  "note": "subject-independent: 1-NN DTW to the 4 training subjects' typed templates (12 per exercise)"
+ }
+}
+2026-09-24 05:24:52,857 INFO VERDICT: The best baseline (threshold_feat_exercise) matches or beats the TCN on macro-F1 (gap -7.7 points). The error types are largely captured by rep duration and amplitude.
+2026-09-24 05:24:52,858 INFO artefacts in D:\capstone-pted\exercise-recog\outputs\quality\quality_tcn_group

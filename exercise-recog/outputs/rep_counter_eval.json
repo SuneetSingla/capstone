@@ -1,0 +1,209 @@
+{
+  "protocol_reps": {
+    "test.txt": 30,
+    "template_session.txt": 9
+  },
+  "n_recordings": 50,
+  "default_config": {
+    "fs_hz": 25,
+    "lowpass_cutoff_hz": 0.75,
+    "filter_order": 4,
+    "min_rep_period_s": 2.0,
+    "min_prominence_frac": 0.15,
+    "max_rep_period_s": 20.0,
+    "channel_selection": "periodicity",
+    "reference_channel": null,
+    "detrend_window_s": null,
+    "segment_length": 128,
+    "edge_policy": "include",
+    "min_edge_fraction": 0.5
+  },
+  "default": {
+    "all": {
+      "n": 50,
+      "n_exceptions": 0,
+      "mae": 0.34,
+      "within_1": 0.96,
+      "exact": 0.72,
+      "mean_signed_error": -0.06
+    },
+    "test.txt": {
+      "n": 25,
+      "n_exceptions": 0,
+      "mae": 0.4,
+      "within_1": 0.92,
+      "exact": 0.72,
+      "mean_signed_error": -0.08
+    },
+    "template_session.txt": {
+      "n": 25,
+      "n_exceptions": 0,
+      "mae": 0.28,
+      "within_1": 1.0,
+      "exact": 0.72,
+      "mean_signed_error": -0.04
+    },
+    "reference_channel_counts": {
+      "u2_acc_x": 25,
+      "u2_gyr_z": 9,
+      "u2_gyr_y": 5,
+      "u2_gyr_x": 3,
+      "u2_acc_z": 2,
+      "u2_mag_z": 2,
+      "u2_acc_y": 2,
+      "u2_mag_x": 1,
+      "u2_mag_y": 1
+    },
+    "exceptions": {}
+  },
+  "edge_policy_drop": {
+    "n": 50,
+    "n_exceptions": 0,
+    "mae": 1.54,
+    "within_1": 0.48,
+    "exact": 0.02,
+    "mean_signed_error": -1.5
+  },
+  "channel_low_freq_energy": {
+    "n": 50,
+    "n_exceptions": 0,
+    "mae": 4.58,
+    "within_1": 0.7,
+    "exact": 0.28,
+    "mean_signed_error": -4.5
+  },
+  "loso_parameter_selection": {
+    "grid": {
+      "lowpass_cutoff_hz": [
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        2.0
+      ],
+      "min_rep_period_s": [
+        1.0,
+        1.6,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "min_prominence_frac": [
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ],
+      "detrend_window_s": [
+        null,
+        20.0
+      ]
+    },
+    "folds": [
+      {
+        "test_subject": "s1",
+        "chosen": {
+          "lowpass_cutoff_hz": 0.75,
+          "min_rep_period_s": 2.0,
+          "min_prominence_frac": 0.15,
+          "detrend_window_s": null
+        },
+        "train_mae": 0.25,
+        "held_out_n": 10,
+        "held_out_n_exceptions": 0,
+        "held_out_mae": 0.7,
+        "held_out_within_1": 0.9,
+        "held_out_exact": 0.5,
+        "held_out_mean_signed_error": -0.1
+      },
+      {
+        "test_subject": "s2",
+        "chosen": {
+          "lowpass_cutoff_hz": 0.75,
+          "min_rep_period_s": 2.0,
+          "min_prominence_frac": 0.15,
+          "detrend_window_s": null
+        },
+        "train_mae": 0.35,
+        "held_out_n": 10,
+        "held_out_n_exceptions": 0,
+        "held_out_mae": 0.3,
+        "held_out_within_1": 1.0,
+        "held_out_exact": 0.7,
+        "held_out_mean_signed_error": -0.1
+      },
+      {
+        "test_subject": "s3",
+        "chosen": {
+          "lowpass_cutoff_hz": 0.75,
+          "min_rep_period_s": 2.0,
+          "min_prominence_frac": 0.15,
+          "detrend_window_s": null
+        },
+        "train_mae": 0.425,
+        "held_out_n": 10,
+        "held_out_n_exceptions": 0,
+        "held_out_mae": 0.0,
+        "held_out_within_1": 1.0,
+        "held_out_exact": 1.0,
+        "held_out_mean_signed_error": 0.0
+      },
+      {
+        "test_subject": "s4",
+        "chosen": {
+          "lowpass_cutoff_hz": 0.75,
+          "min_rep_period_s": 2.0,
+          "min_prominence_frac": 0.15,
+          "detrend_window_s": null
+        },
+        "train_mae": 0.35,
+        "held_out_n": 10,
+        "held_out_n_exceptions": 0,
+        "held_out_mae": 0.3,
+        "held_out_within_1": 1.0,
+        "held_out_exact": 0.7,
+        "held_out_mean_signed_error": -0.3
+      },
+      {
+        "test_subject": "s5",
+        "chosen": {
+          "lowpass_cutoff_hz": 0.75,
+          "min_rep_period_s": 2.0,
+          "min_prominence_frac": 0.15,
+          "detrend_window_s": null
+        },
+        "train_mae": 0.325,
+        "held_out_n": 10,
+        "held_out_n_exceptions": 0,
+        "held_out_mae": 0.4,
+        "held_out_within_1": 0.9,
+        "held_out_exact": 0.7,
+        "held_out_mean_signed_error": 0.2
+      }
+    ],
+    "pooled_held_out": {
+      "n": 50,
+      "n_exceptions": 0,
+      "mae": 0.34,
+      "within_1": 0.96,
+      "exact": 0.72,
+      "mean_signed_error": -0.06
+    },
+    "test.txt": {
+      "n": 25,
+      "n_exceptions": 0,
+      "mae": 0.4,
+      "within_1": 0.92,
+      "exact": 0.72,
+      "mean_signed_error": -0.08
+    },
+    "template_session.txt": {
+      "n": 25,
+      "n_exceptions": 0,
+      "mae": 0.28,
+      "within_1": 1.0,
+      "exact": 0.72,
+      "mean_signed_error": -0.04
+    }
+  }
+}

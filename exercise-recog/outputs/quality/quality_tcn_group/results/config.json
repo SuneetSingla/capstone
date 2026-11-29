@@ -1,0 +1,126 @@
+{
+  "fs_hz": 25,
+  "units": [
+    "u1",
+    "u2"
+  ],
+  "sensor_columns": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyr_x",
+    "gyr_y",
+    "gyr_z",
+    "mag_x",
+    "mag_y",
+    "mag_z"
+  ],
+  "lowpass_cutoff_hz": null,
+  "lowpass_order": 4,
+  "epochs": 50,
+  "patience": 10,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "grad_clip_max_norm": 1.0,
+  "num_workers": 0,
+  "tcn_channels": [
+    32,
+    64,
+    64,
+    128
+  ],
+  "tcn_dilations": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "kernel_size": 3,
+  "tcn_dropout": 0.1,
+  "head_hidden": [
+    128,
+    64
+  ],
+  "head_dropout": 0.2,
+  "norm": "group",
+  "group_norm_groups": 8,
+  "augment": true,
+  "aug_noise_prob": 0.5,
+  "aug_noise_std": 0.02,
+  "aug_scale_prob": 0.5,
+  "aug_scale_range": [
+    0.9,
+    1.1
+  ],
+  "aug_shift_prob": 0.5,
+  "aug_max_shift": 8,
+  "aug_mask_prob": 0.3,
+  "aug_mask_len_range": [
+    4,
+    12
+  ],
+  "task": "execution_quality_3class",
+  "exercises": [
+    "e1",
+    "e3",
+    "e4",
+    "e6",
+    "e8"
+  ],
+  "labels": [
+    "correct",
+    "fast",
+    "low_amp"
+  ],
+  "window_size": 128,
+  "arrays_dir": "arrays/quality",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "seed": 42,
+  "exercise_embedding_dim": 8,
+  "class_weighted_loss": true,
+  "train_on_suspect": false,
+  "drop_contaminated": true,
+  "contaminated_reps": [
+    {
+      "row": 285,
+      "subject": "s2",
+      "exercise": "e8",
+      "label": 1,
+      "start": 3244,
+      "end": 3522,
+      "reason": "rest after the fast block plus start of a stray movement (11.2 s), not a rep"
+    },
+    {
+      "row": 286,
+      "subject": "s2",
+      "exercise": "e8",
+      "label": 1,
+      "start": 3522,
+      "end": 3678,
+      "reason": "stray movement after the fast block (6.3 s), not a rep"
+    },
+    {
+      "row": 316,
+      "subject": "s3",
+      "exercise": "e1",
+      "label": 2,
+      "start": 4307,
+      "end": 4346,
+      "reason": "small bump between reps (1.6 s, range 0.8 vs ~4.5), not a rep"
+    },
+    {
+      "row": 321,
+      "subject": "s3",
+      "exercise": "e1",
+      "label": 2,
+      "start": 4866,
+      "end": 4909,
+      "reason": "small bump between reps (1.8 s, range 0.9 vs ~4.5), not a rep"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "fs_hz": 25,
+  "window_size": 128,
+  "stride": 64,
+  "exercises": [
+    "e1",
+    "e3",
+    "e4",
+    "e6",
+    "e8"
+  ],
+  "units": [
+    "u1",
+    "u2"
+  ],
+  "sensor_columns": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyr_x",
+    "gyr_y",
+    "gyr_z",
+    "mag_x",
+    "mag_y",
+    "mag_z"
+  ],
+  "session_file": "test.txt",
+  "lowpass_cutoff_hz": null,
+  "lowpass_order": 4,
+  "seed": 45,
+  "epochs": 50,
+  "patience": 10,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "grad_clip_max_norm": 1.0,
+  "num_workers": 0,
+  "tcn_channels": [
+    32,
+    64,
+    64,
+    128
+  ],
+  "tcn_dilations": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "kernel_size": 3,
+  "tcn_dropout": 0.1,
+  "head_hidden": [
+    128,
+    64
+  ],
+  "head_dropout": 0.2,
+  "norm": "batch",
+  "group_norm_groups": 8,
+  "augment": true,
+  "aug_noise_prob": 0.5,
+  "aug_noise_std": 0.02,
+  "aug_scale_prob": 0.5,
+  "aug_scale_range": [
+    0.9,
+    1.1
+  ],
+  "aug_shift_prob": 0.5,
+  "aug_max_shift": 8,
+  "aug_mask_prob": 0.3,
+  "aug_mask_len_range": [
+    4,
+    12
+  ]
+}

@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.0
+torch>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+scipy>=1.10  # rep_counter.py and the optional lowpass_cutoff_hz filter

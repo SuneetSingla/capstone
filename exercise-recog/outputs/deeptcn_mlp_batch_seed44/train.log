@@ -1,0 +1,217 @@
+2026-09-07 15:37:22,876 INFO command line: train_recognition.py train --norm batch --seed 44 --run_name deeptcn_mlp_batch_seed44
+2026-09-07 15:37:22,897 INFO Loading prebuilt arrays: arrays\X.npy, arrays\y.npy, arrays\groups.npy
+2026-09-07 15:37:22,956 INFO X (2120, 128, 18)  labels [0, 1, 2, 3, 4]  subjects ['s1', 's2', 's3', 's4', 's5']  device cuda
+2026-09-07 15:37:22,986 INFO Environment: {"python": "3.11.9", "platform": "Windows-10-10.0.26200-SP0", "torch": "2.11.0+cu128", "numpy": "2.4.6", "pandas": "3.0.3", "sklearn": "1.8.0", "cuda_available": true, "device": "cuda", "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"}
+2026-09-07 15:37:22,992 INFO Trainable parameters: 81733
+2026-09-07 15:37:22,992 INFO TCN receptive field: 31 samples = 1.24 s
+2026-09-07 15:37:22,993 INFO ========== Fold 1 / test subject s1 ==========
+2026-09-07 15:37:22,996 INFO train subjects=['s2', 's3', 's4']  val subject=s5  test subject=s1
+2026-09-07 15:37:22,996 INFO windows: train=1269 val=396 test=455
+2026-09-07 15:37:26,130 INFO epoch   1  train_loss=0.5808  val_loss=0.0001  lr=1.00e-03
+2026-09-07 15:37:27,468 INFO epoch   2  train_loss=0.0159  val_loss=0.0000  lr=9.99e-04
+2026-09-07 15:37:28,779 INFO epoch   3  train_loss=0.0015  val_loss=0.0000  lr=9.96e-04
+2026-09-07 15:37:30,111 INFO epoch   4  train_loss=0.0004  val_loss=0.0000  lr=9.91e-04
+2026-09-07 15:37:31,446 INFO epoch   5  train_loss=0.0212  val_loss=0.0000  lr=9.84e-04
+2026-09-07 15:37:32,825 INFO epoch   6  train_loss=0.0035  val_loss=0.0000  lr=9.76e-04
+2026-09-07 15:37:34,173 INFO epoch   7  train_loss=0.0005  val_loss=0.0000  lr=9.65e-04
+2026-09-07 15:37:35,524 INFO epoch   8  train_loss=0.0002  val_loss=0.0000  lr=9.52e-04
+2026-09-07 15:37:36,850 INFO epoch   9  train_loss=0.0001  val_loss=0.0000  lr=9.38e-04
+2026-09-07 15:37:38,196 INFO epoch  10  train_loss=0.0001  val_loss=0.0000  lr=9.22e-04
+2026-09-07 15:37:39,579 INFO epoch  11  train_loss=0.0001  val_loss=0.0000  lr=9.05e-04
+2026-09-07 15:37:40,951 INFO epoch  12  train_loss=0.0001  val_loss=0.0000  lr=8.85e-04
+2026-09-07 15:37:42,370 INFO epoch  13  train_loss=0.0073  val_loss=0.0000  lr=8.64e-04
+2026-09-07 15:37:43,805 INFO epoch  14  train_loss=0.0098  val_loss=0.0000  lr=8.42e-04
+2026-09-07 15:37:45,240 INFO epoch  15  train_loss=0.0017  val_loss=0.0000  lr=8.19e-04
+2026-09-07 15:37:46,630 INFO epoch  16  train_loss=0.0002  val_loss=0.0000  lr=7.94e-04
+2026-09-07 15:37:48,063 INFO epoch  17  train_loss=0.0001  val_loss=0.0000  lr=7.68e-04
+2026-09-07 15:37:49,495 INFO epoch  18  train_loss=0.0001  val_loss=0.0000  lr=7.41e-04
+2026-09-07 15:37:50,894 INFO epoch  19  train_loss=0.0001  val_loss=0.0000  lr=7.13e-04
+2026-09-07 15:37:52,325 INFO epoch  20  train_loss=0.0001  val_loss=0.0000  lr=6.84e-04
+2026-09-07 15:37:53,787 INFO epoch  21  train_loss=0.0001  val_loss=0.0000  lr=6.55e-04
+2026-09-07 15:37:55,262 INFO epoch  22  train_loss=0.0000  val_loss=0.0000  lr=6.24e-04
+2026-09-07 15:37:56,766 INFO epoch  23  train_loss=0.0000  val_loss=0.0000  lr=5.94e-04
+2026-09-07 15:37:58,251 INFO epoch  24  train_loss=0.0000  val_loss=0.0000  lr=5.63e-04
+2026-09-07 15:37:59,716 INFO epoch  25  train_loss=0.0000  val_loss=0.0000  lr=5.31e-04
+2026-09-07 15:38:01,165 INFO epoch  26  train_loss=0.0000  val_loss=0.0000  lr=5.00e-04
+2026-09-07 15:38:02,628 INFO epoch  27  train_loss=0.0005  val_loss=0.0000  lr=4.69e-04
+2026-09-07 15:38:04,073 INFO epoch  28  train_loss=0.0050  val_loss=0.0000  lr=4.37e-04
+2026-09-07 15:38:05,522 INFO epoch  29  train_loss=0.0000  val_loss=0.0000  lr=4.06e-04
+2026-09-07 15:38:06,959 INFO epoch  30  train_loss=0.0001  val_loss=0.0000  lr=3.76e-04
+2026-09-07 15:38:08,409 INFO epoch  31  train_loss=0.0000  val_loss=0.0000  lr=3.45e-04
+2026-09-07 15:38:09,861 INFO epoch  32  train_loss=0.0000  val_loss=0.0000  lr=3.16e-04
+2026-09-07 15:38:11,310 INFO epoch  33  train_loss=0.0000  val_loss=0.0000  lr=2.87e-04
+2026-09-07 15:38:12,808 INFO epoch  34  train_loss=0.0005  val_loss=0.0000  lr=2.59e-04
+2026-09-07 15:38:14,260 INFO epoch  35  train_loss=0.0001  val_loss=0.0000  lr=2.32e-04
+2026-09-07 15:38:15,700 INFO epoch  36  train_loss=0.0001  val_loss=0.0000  lr=2.06e-04
+2026-09-07 15:38:17,130 INFO epoch  37  train_loss=0.0000  val_loss=0.0000  lr=1.81e-04
+2026-09-07 15:38:18,577 INFO epoch  38  train_loss=0.0000  val_loss=0.0000  lr=1.58e-04
+2026-09-07 15:38:20,015 INFO epoch  39  train_loss=0.0001  val_loss=0.0000  lr=1.36e-04
+2026-09-07 15:38:21,462 INFO epoch  40  train_loss=0.0000  val_loss=0.0000  lr=1.15e-04
+2026-09-07 15:38:22,905 INFO epoch  41  train_loss=0.0000  val_loss=0.0000  lr=9.55e-05
+2026-09-07 15:38:24,347 INFO epoch  42  train_loss=0.0001  val_loss=0.0000  lr=7.78e-05
+2026-09-07 15:38:24,347 INFO early stopping at epoch 42 (best epoch 32)
+2026-09-07 15:38:24,454 INFO fold 1: acc=1.0000  macroP=1.0000  macroR=1.0000  macroF1=1.0000
+2026-09-07 15:38:24,455 INFO confusion matrix (rows=true, cols=pred, order ['e1', 'e3', 'e4', 'e6', 'e8']):
+[[91  0  0  0  0]
+ [ 0 93  0  0  0]
+ [ 0  0 89  0  0]
+ [ 0  0  0 91  0]
+ [ 0  0  0  0 91]]
+2026-09-07 15:38:24,455 INFO train time 60.1 s; offline batched latency 0.1805 ms/window on NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-09-07 15:38:24,455 INFO ========== Fold 2 / test subject s2 ==========
+2026-09-07 15:38:24,458 INFO train subjects=['s1', 's3', 's5']  val subject=s4  test subject=s2
+2026-09-07 15:38:24,458 INFO windows: train=1285 val=428 test=407
+2026-09-07 15:38:26,086 INFO epoch   1  train_loss=0.5484  val_loss=0.0002  lr=1.00e-03
+2026-09-07 15:38:27,552 INFO epoch   2  train_loss=0.0113  val_loss=0.0000  lr=9.99e-04
+2026-09-07 15:38:29,014 INFO epoch   3  train_loss=0.0070  val_loss=0.0000  lr=9.96e-04
+2026-09-07 15:38:30,461 INFO epoch   4  train_loss=0.0047  val_loss=0.0000  lr=9.91e-04
+2026-09-07 15:38:31,906 INFO epoch   5  train_loss=0.0004  val_loss=0.0000  lr=9.84e-04
+2026-09-07 15:38:33,353 INFO epoch   6  train_loss=0.0184  val_loss=0.0000  lr=9.76e-04
+2026-09-07 15:38:34,797 INFO epoch   7  train_loss=0.0019  val_loss=0.0000  lr=9.65e-04
+2026-09-07 15:38:36,240 INFO epoch   8  train_loss=0.0007  val_loss=0.0000  lr=9.52e-04
+2026-09-07 15:38:37,688 INFO epoch   9  train_loss=0.0003  val_loss=0.0000  lr=9.38e-04
+2026-09-07 15:38:39,137 INFO epoch  10  train_loss=0.0011  val_loss=0.0000  lr=9.22e-04
+2026-09-07 15:38:40,587 INFO epoch  11  train_loss=0.0014  val_loss=0.0000  lr=9.05e-04
+2026-09-07 15:38:42,023 INFO epoch  12  train_loss=0.0018  val_loss=0.0004  lr=8.85e-04
+2026-09-07 15:38:43,473 INFO epoch  13  train_loss=0.0059  val_loss=0.0000  lr=8.64e-04
+2026-09-07 15:38:44,956 INFO epoch  14  train_loss=0.0015  val_loss=0.0000  lr=8.42e-04
+2026-09-07 15:38:46,481 INFO epoch  15  train_loss=0.0001  val_loss=0.0000  lr=8.19e-04
+2026-09-07 15:38:47,928 INFO epoch  16  train_loss=0.0117  val_loss=0.0000  lr=7.94e-04
+2026-09-07 15:38:49,377 INFO epoch  17  train_loss=0.0025  val_loss=0.0000  lr=7.68e-04
+2026-09-07 15:38:50,824 INFO epoch  18  train_loss=0.0009  val_loss=0.0000  lr=7.41e-04
+2026-09-07 15:38:52,273 INFO epoch  19  train_loss=0.0005  val_loss=0.0000  lr=7.13e-04
+2026-09-07 15:38:53,736 INFO epoch  20  train_loss=0.0009  val_loss=0.0000  lr=6.84e-04
+2026-09-07 15:38:55,183 INFO epoch  21  train_loss=0.0002  val_loss=0.0000  lr=6.55e-04
+2026-09-07 15:38:56,653 INFO epoch  22  train_loss=0.0158  val_loss=0.0000  lr=6.24e-04
+2026-09-07 15:38:58,114 INFO epoch  23  train_loss=0.0125  val_loss=0.0000  lr=5.94e-04
+2026-09-07 15:38:59,577 INFO epoch  24  train_loss=0.0153  val_loss=0.0298  lr=5.63e-04
+2026-09-07 15:39:01,065 INFO epoch  25  train_loss=0.0002  val_loss=0.0000  lr=5.31e-04
+2026-09-07 15:39:02,520 INFO epoch  26  train_loss=0.0041  val_loss=0.0000  lr=5.00e-04
+2026-09-07 15:39:03,979 INFO epoch  27  train_loss=0.0001  val_loss=0.0000  lr=4.69e-04
+2026-09-07 15:39:05,455 INFO epoch  28  train_loss=0.0003  val_loss=0.0000  lr=4.37e-04
+2026-09-07 15:39:06,935 INFO epoch  29  train_loss=0.0001  val_loss=0.0000  lr=4.06e-04
+2026-09-07 15:39:08,386 INFO epoch  30  train_loss=0.0001  val_loss=0.0000  lr=3.76e-04
+2026-09-07 15:39:09,843 INFO epoch  31  train_loss=0.0000  val_loss=0.0000  lr=3.45e-04
+2026-09-07 15:39:11,292 INFO epoch  32  train_loss=0.0000  val_loss=0.0000  lr=3.16e-04
+2026-09-07 15:39:12,732 INFO epoch  33  train_loss=0.0000  val_loss=0.0000  lr=2.87e-04
+2026-09-07 15:39:14,176 INFO epoch  34  train_loss=0.0000  val_loss=0.0000  lr=2.59e-04
+2026-09-07 15:39:15,626 INFO epoch  35  train_loss=0.0000  val_loss=0.0000  lr=2.32e-04
+2026-09-07 15:39:17,070 INFO epoch  36  train_loss=0.0000  val_loss=0.0000  lr=2.06e-04
+2026-09-07 15:39:18,521 INFO epoch  37  train_loss=0.0000  val_loss=0.0000  lr=1.81e-04
+2026-09-07 15:39:19,966 INFO epoch  38  train_loss=0.0000  val_loss=0.0000  lr=1.58e-04
+2026-09-07 15:39:21,413 INFO epoch  39  train_loss=0.0000  val_loss=0.0000  lr=1.36e-04
+2026-09-07 15:39:22,871 INFO epoch  40  train_loss=0.0202  val_loss=0.0000  lr=1.15e-04
+2026-09-07 15:39:24,346 INFO epoch  41  train_loss=0.0003  val_loss=0.0000  lr=9.55e-05
+2026-09-07 15:39:25,788 INFO epoch  42  train_loss=0.0000  val_loss=0.0000  lr=7.78e-05
+2026-09-07 15:39:27,239 INFO epoch  43  train_loss=0.0003  val_loss=0.0000  lr=6.18e-05
+2026-09-07 15:39:28,687 INFO epoch  44  train_loss=0.0000  val_loss=0.0001  lr=4.76e-05
+2026-09-07 15:39:30,160 INFO epoch  45  train_loss=0.0001  val_loss=0.0000  lr=3.51e-05
+2026-09-07 15:39:31,624 INFO epoch  46  train_loss=0.0000  val_loss=0.0001  lr=2.45e-05
+2026-09-07 15:39:33,070 INFO epoch  47  train_loss=0.0000  val_loss=0.0000  lr=1.57e-05
+2026-09-07 15:39:34,510 INFO epoch  48  train_loss=0.0002  val_loss=0.0000  lr=8.86e-06
+2026-09-07 15:39:35,956 INFO epoch  49  train_loss=0.0058  val_loss=0.0000  lr=3.94e-06
+2026-09-07 15:39:37,409 INFO epoch  50  train_loss=0.0000  val_loss=0.0000  lr=9.87e-07
+2026-09-07 15:39:37,409 INFO early stopping at epoch 50 (best epoch 40)
+2026-09-07 15:39:37,500 INFO fold 2: acc=0.9975  macroP=0.9977  macroR=0.9974  macroF1=0.9975
+2026-09-07 15:39:37,500 INFO confusion matrix (rows=true, cols=pred, order ['e1', 'e3', 'e4', 'e6', 'e8']):
+[[85  0  0  0  0]
+ [ 0 83  0  0  0]
+ [ 0  0 81  0  0]
+ [ 0  0  0 80  0]
+ [ 1  0  0  0 77]]
+2026-09-07 15:39:37,500 INFO train time 72.8 s; offline batched latency 0.1664 ms/window on NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-09-07 15:39:37,501 INFO ========== Fold 3 / test subject s3 ==========
+2026-09-07 15:39:37,502 INFO train subjects=['s2', 's4', 's5']  val subject=s1  test subject=s3
+2026-09-07 15:39:37,503 INFO windows: train=1231 val=455 test=434
+2026-09-07 15:39:39,023 INFO epoch   1  train_loss=0.6643  val_loss=0.0074  lr=1.00e-03
+2026-09-07 15:39:40,430 INFO epoch   2  train_loss=0.0106  val_loss=0.0001  lr=9.99e-04
+2026-09-07 15:39:41,834 INFO epoch   3  train_loss=0.0015  val_loss=0.0385  lr=9.96e-04
+2026-09-07 15:39:43,238 INFO epoch   4  train_loss=0.0006  val_loss=0.0002  lr=9.91e-04
+2026-09-07 15:39:44,637 INFO epoch   5  train_loss=0.0004  val_loss=0.0000  lr=9.84e-04
+2026-09-07 15:39:46,037 INFO epoch   6  train_loss=0.0008  val_loss=0.0009  lr=9.76e-04
+2026-09-07 15:39:47,429 INFO epoch   7  train_loss=0.0011  val_loss=0.0000  lr=9.65e-04
+2026-09-07 15:39:48,833 INFO epoch   8  train_loss=0.0015  val_loss=0.0012  lr=9.52e-04
+2026-09-07 15:39:50,238 INFO epoch   9  train_loss=0.0103  val_loss=0.0131  lr=9.38e-04
+2026-09-07 15:39:51,639 INFO epoch  10  train_loss=0.0119  val_loss=0.2722  lr=9.22e-04
+2026-09-07 15:39:53,035 INFO epoch  11  train_loss=0.0045  val_loss=0.1394  lr=9.05e-04
+2026-09-07 15:39:54,430 INFO epoch  12  train_loss=0.0004  val_loss=0.0340  lr=8.85e-04
+2026-09-07 15:39:55,823 INFO epoch  13  train_loss=0.0001  val_loss=0.1386  lr=8.64e-04
+2026-09-07 15:39:57,234 INFO epoch  14  train_loss=0.0002  val_loss=0.2319  lr=8.42e-04
+2026-09-07 15:39:58,634 INFO epoch  15  train_loss=0.0002  val_loss=0.1986  lr=8.19e-04
+2026-09-07 15:40:00,044 INFO epoch  16  train_loss=0.0007  val_loss=0.7400  lr=7.94e-04
+2026-09-07 15:40:01,449 INFO epoch  17  train_loss=0.0225  val_loss=0.0832  lr=7.68e-04
+2026-09-07 15:40:01,449 INFO early stopping at epoch 17 (best epoch 7)
+2026-09-07 15:40:01,537 INFO fold 3: acc=1.0000  macroP=1.0000  macroR=1.0000  macroF1=1.0000
+2026-09-07 15:40:01,537 INFO confusion matrix (rows=true, cols=pred, order ['e1', 'e3', 'e4', 'e6', 'e8']):
+[[84  0  0  0  0]
+ [ 0 88  0  0  0]
+ [ 0  0 86  0  0]
+ [ 0  0  0 87  0]
+ [ 0  0  0  0 89]]
+2026-09-07 15:40:01,537 INFO train time 23.9 s; offline batched latency 0.1505 ms/window on NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-09-07 15:40:01,537 INFO ========== Fold 4 / test subject s4 ==========
+2026-09-07 15:40:01,539 INFO train subjects=['s2', 's3', 's5']  val subject=s1  test subject=s4
+2026-09-07 15:40:01,539 INFO windows: train=1237 val=455 test=428
+2026-09-07 15:40:03,040 INFO epoch   1  train_loss=0.5718  val_loss=0.0026  lr=1.00e-03
+2026-09-07 15:40:04,457 INFO epoch   2  train_loss=0.0299  val_loss=0.2257  lr=9.99e-04
+2026-09-07 15:40:05,871 INFO epoch   3  train_loss=0.0009  val_loss=0.0284  lr=9.96e-04
+2026-09-07 15:40:07,276 INFO epoch   4  train_loss=0.0005  val_loss=0.0012  lr=9.91e-04
+2026-09-07 15:40:08,688 INFO epoch   5  train_loss=0.0020  val_loss=0.0063  lr=9.84e-04
+2026-09-07 15:40:10,095 INFO epoch   6  train_loss=0.0097  val_loss=0.0449  lr=9.76e-04
+2026-09-07 15:40:11,493 INFO epoch   7  train_loss=0.0058  val_loss=0.1248  lr=9.65e-04
+2026-09-07 15:40:12,894 INFO epoch   8  train_loss=0.0007  val_loss=0.1503  lr=9.52e-04
+2026-09-07 15:40:14,294 INFO epoch   9  train_loss=0.0192  val_loss=0.0112  lr=9.38e-04
+2026-09-07 15:40:15,687 INFO epoch  10  train_loss=0.0122  val_loss=2.2635  lr=9.22e-04
+2026-09-07 15:40:17,109 INFO epoch  11  train_loss=0.0046  val_loss=1.2740  lr=9.05e-04
+2026-09-07 15:40:18,507 INFO epoch  12  train_loss=0.0003  val_loss=0.3868  lr=8.85e-04
+2026-09-07 15:40:19,908 INFO epoch  13  train_loss=0.0073  val_loss=0.0020  lr=8.64e-04
+2026-09-07 15:40:21,307 INFO epoch  14  train_loss=0.0002  val_loss=0.5592  lr=8.42e-04
+2026-09-07 15:40:21,307 INFO early stopping at epoch 14 (best epoch 4)
+2026-09-07 15:40:21,379 INFO fold 4: acc=1.0000  macroP=1.0000  macroR=1.0000  macroF1=1.0000
+2026-09-07 15:40:21,379 INFO confusion matrix (rows=true, cols=pred, order ['e1', 'e3', 'e4', 'e6', 'e8']):
+[[89  0  0  0  0]
+ [ 0 85  0  0  0]
+ [ 0  0 87  0  0]
+ [ 0  0  0 82  0]
+ [ 0  0  0  0 85]]
+2026-09-07 15:40:21,380 INFO train time 19.7 s; offline batched latency 0.1197 ms/window on NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-09-07 15:40:21,380 INFO ========== Fold 5 / test subject s5 ==========
+2026-09-07 15:40:21,381 INFO train subjects=['s2', 's3', 's4']  val subject=s1  test subject=s5
+2026-09-07 15:40:21,381 INFO windows: train=1269 val=455 test=396
+2026-09-07 15:40:22,907 INFO epoch   1  train_loss=0.5915  val_loss=0.0004  lr=1.00e-03
+2026-09-07 15:40:24,345 INFO epoch   2  train_loss=0.0135  val_loss=0.0000  lr=9.99e-04
+2026-09-07 15:40:25,779 INFO epoch   3  train_loss=0.0021  val_loss=0.0005  lr=9.96e-04
+2026-09-07 15:40:27,234 INFO epoch   4  train_loss=0.0021  val_loss=0.0001  lr=9.91e-04
+2026-09-07 15:40:28,689 INFO epoch   5  train_loss=0.0178  val_loss=0.0000  lr=9.84e-04
+2026-09-07 15:40:30,136 INFO epoch   6  train_loss=0.0046  val_loss=0.0001  lr=9.76e-04
+2026-09-07 15:40:31,577 INFO epoch   7  train_loss=0.0003  val_loss=0.0000  lr=9.65e-04
+2026-09-07 15:40:33,023 INFO epoch   8  train_loss=0.0007  val_loss=0.0000  lr=9.52e-04
+2026-09-07 15:40:34,461 INFO epoch   9  train_loss=0.0015  val_loss=0.0000  lr=9.38e-04
+2026-09-07 15:40:35,916 INFO epoch  10  train_loss=0.0001  val_loss=0.0001  lr=9.22e-04
+2026-09-07 15:40:37,366 INFO epoch  11  train_loss=0.0001  val_loss=0.0000  lr=9.05e-04
+2026-09-07 15:40:38,826 INFO epoch  12  train_loss=0.0001  val_loss=0.0001  lr=8.85e-04
+2026-09-07 15:40:40,273 INFO epoch  13  train_loss=0.0000  val_loss=0.0000  lr=8.64e-04
+2026-09-07 15:40:41,715 INFO epoch  14  train_loss=0.0001  val_loss=0.0000  lr=8.42e-04
+2026-09-07 15:40:43,126 INFO epoch  15  train_loss=0.0001  val_loss=0.0000  lr=8.19e-04
+2026-09-07 15:40:43,126 INFO early stopping at epoch 15 (best epoch 5)
+2026-09-07 15:40:43,183 INFO fold 5: acc=1.0000  macroP=1.0000  macroR=1.0000  macroF1=1.0000
+2026-09-07 15:40:43,183 INFO confusion matrix (rows=true, cols=pred, order ['e1', 'e3', 'e4', 'e6', 'e8']):
+[[79  0  0  0  0]
+ [ 0 79  0  0  0]
+ [ 0  0 79  0  0]
+ [ 0  0  0 81  0]
+ [ 0  0  0  0 78]]
+2026-09-07 15:40:43,184 INFO train time 21.7 s; offline batched latency 0.0987 ms/window on NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-09-07 15:40:43,190 INFO ==================== LOSO RESULTS (deeptcn_mlp_batch_seed44) ====================
+2026-09-07 15:40:43,190 INFO fold 1 (test s1, val s5): acc=1.0000 P=1.0000 R=1.0000 F1=1.0000
+2026-09-07 15:40:43,190 INFO fold 2 (test s2, val s4): acc=0.9975 P=0.9977 R=0.9974 F1=0.9975
+2026-09-07 15:40:43,190 INFO fold 3 (test s3, val s1): acc=1.0000 P=1.0000 R=1.0000 F1=1.0000
+2026-09-07 15:40:43,190 INFO fold 4 (test s4, val s1): acc=1.0000 P=1.0000 R=1.0000 F1=1.0000
+2026-09-07 15:40:43,190 INFO fold 5 (test s5, val s1): acc=1.0000 P=1.0000 R=1.0000 F1=1.0000
+2026-09-07 15:40:43,190 INFO mean accuracy         = 0.9995 +/- 0.0010 (std ddof=0)
+2026-09-07 15:40:43,190 INFO mean macro_precision  = 0.9995 +/- 0.0009 (std ddof=0)
+2026-09-07 15:40:43,190 INFO mean macro_recall     = 0.9995 +/- 0.0010 (std ddof=0)
+2026-09-07 15:40:43,190 INFO mean macro_f1         = 0.9995 +/- 0.0010 (std ddof=0)
+2026-09-07 15:40:43,190 INFO mean LOSO accuracy = 99.95%
+2026-09-07 15:40:43,190 INFO offline batched latency on NVIDIA GeForce RTX 3050 6GB Laptop GPU: 0.1432 ms/window (not ESP32 latency)
+2026-09-07 15:40:43,191 INFO artefacts written to D:\capstone-pted\exercise-recog\outputs\deeptcn_mlp_batch_seed44
