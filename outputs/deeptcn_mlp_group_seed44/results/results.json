@@ -1,0 +1,259 @@
+{
+  "run_name": "deeptcn_mlp_group_seed44",
+  "protocol": "LOSO over s1..s5; one whole training subject held out for validation in each fold",
+  "std_ddof": 0,
+  "n_folds": 5,
+  "n_windows_total": 2120,
+  "trainable_parameters": 81733,
+  "receptive_field_samples": 31,
+  "latency_note": "offline_batched_latency_ms_per_window is batched inference on the training machine (see environment.device_name), NOT on-device ESP32 latency. Edge latency is future work.",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sklearn": "1.8.0",
+    "cuda_available": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "config": {
+    "fs_hz": 25,
+    "window_size": 128,
+    "stride": 64,
+    "exercises": [
+      "e1",
+      "e3",
+      "e4",
+      "e6",
+      "e8"
+    ],
+    "units": [
+      "u1",
+      "u2"
+    ],
+    "sensor_columns": [
+      "acc_x",
+      "acc_y",
+      "acc_z",
+      "gyr_x",
+      "gyr_y",
+      "gyr_z",
+      "mag_x",
+      "mag_y",
+      "mag_z"
+    ],
+    "session_file": "test.txt",
+    "lowpass_cutoff_hz": null,
+    "lowpass_order": 4,
+    "seed": 44,
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip_max_norm": 1.0,
+    "num_workers": 0,
+    "tcn_channels": [
+      32,
+      64,
+      64,
+      128
+    ],
+    "tcn_dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "kernel_size": 3,
+    "tcn_dropout": 0.1,
+    "head_hidden": [
+      128,
+      64
+    ],
+    "head_dropout": 0.2,
+    "norm": "group",
+    "group_norm_groups": 8,
+    "augment": true,
+    "aug_noise_prob": 0.5,
+    "aug_noise_std": 0.02,
+    "aug_scale_prob": 0.5,
+    "aug_scale_range": [
+      0.9,
+      1.1
+    ],
+    "aug_shift_prob": 0.5,
+    "aug_max_shift": 8,
+    "aug_mask_prob": 0.3,
+    "aug_mask_len_range": [
+      4,
+      12
+    ]
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_subject": "s1",
+      "validation_subject": "s5",
+      "train_subjects": "s2,s3,s4",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 29,
+      "best_val_loss": 2.1072347548147034e-09,
+      "train_time_s": 52.39050119998865,
+      "offline_batched_latency_ms_per_window": 0.1506815385585139,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 455
+    },
+    {
+      "fold": 2,
+      "test_subject": "s2",
+      "validation_subject": "s4",
+      "train_subjects": "s1,s3,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 12,
+      "best_val_loss": 2.3368346467016797e-07,
+      "train_time_s": 29.029436300043017,
+      "offline_batched_latency_ms_per_window": 0.12527837839059952,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 407
+    },
+    {
+      "fold": 3,
+      "test_subject": "s3",
+      "validation_subject": "s1",
+      "train_subjects": "s2,s4,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 47,
+      "best_val_loss": 4.9779698331674026e-09,
+      "train_time_s": 65.7232882999815,
+      "offline_batched_latency_ms_per_window": 0.13104585253672185,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 434
+    },
+    {
+      "fold": 4,
+      "test_subject": "s4",
+      "validation_subject": "s1",
+      "train_subjects": "s2,s3,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 20,
+      "best_val_loss": 1.4933907836363717e-08,
+      "train_time_s": 39.777771699940786,
+      "offline_batched_latency_ms_per_window": 0.10767803722165664,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 428
+    },
+    {
+      "fold": 5,
+      "test_subject": "s5",
+      "validation_subject": "s1",
+      "train_subjects": "s2,s3,s4",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 18,
+      "best_val_loss": 0.0,
+      "train_time_s": 38.46358270000201,
+      "offline_batched_latency_ms_per_window": 0.09137550498255426,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 396
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "macro_precision": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "macro_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "macro_f1": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "offline_batched_latency_ms_per_window": {
+      "mean": 0.12121186233800922,
+      "std": 0.020273521524876516,
+      "min": 0.09137550498255426,
+      "max": 0.1506815385585139
+    },
+    "train_time_s": {
+      "mean": 45.07691603999119,
+      "std": 12.720848477968602,
+      "min": 29.029436300043017,
+      "max": 65.7232882999815
+    }
+  },
+  "confusion_matrix_sum_all_folds": [
+    [
+      428,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      428,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      422,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      421,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      421
+    ]
+  ],
+  "label_names": [
+    "e1",
+    "e3",
+    "e4",
+    "e6",
+    "e8"
+  ]
+}

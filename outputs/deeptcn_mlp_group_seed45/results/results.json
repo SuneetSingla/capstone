@@ -1,0 +1,259 @@
+{
+  "run_name": "deeptcn_mlp_group_seed45",
+  "protocol": "LOSO over s1..s5; one whole training subject held out for validation in each fold",
+  "std_ddof": 0,
+  "n_folds": 5,
+  "n_windows_total": 2120,
+  "trainable_parameters": 81733,
+  "receptive_field_samples": 31,
+  "latency_note": "offline_batched_latency_ms_per_window is batched inference on the training machine (see environment.device_name), NOT on-device ESP32 latency. Edge latency is future work.",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sklearn": "1.8.0",
+    "cuda_available": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "config": {
+    "fs_hz": 25,
+    "window_size": 128,
+    "stride": 64,
+    "exercises": [
+      "e1",
+      "e3",
+      "e4",
+      "e6",
+      "e8"
+    ],
+    "units": [
+      "u1",
+      "u2"
+    ],
+    "sensor_columns": [
+      "acc_x",
+      "acc_y",
+      "acc_z",
+      "gyr_x",
+      "gyr_y",
+      "gyr_z",
+      "mag_x",
+      "mag_y",
+      "mag_z"
+    ],
+    "session_file": "test.txt",
+    "lowpass_cutoff_hz": null,
+    "lowpass_order": 4,
+    "seed": 45,
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip_max_norm": 1.0,
+    "num_workers": 0,
+    "tcn_channels": [
+      32,
+      64,
+      64,
+      128
+    ],
+    "tcn_dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "kernel_size": 3,
+    "tcn_dropout": 0.1,
+    "head_hidden": [
+      128,
+      64
+    ],
+    "head_dropout": 0.2,
+    "norm": "group",
+    "group_norm_groups": 8,
+    "augment": true,
+    "aug_noise_prob": 0.5,
+    "aug_noise_std": 0.02,
+    "aug_scale_prob": 0.5,
+    "aug_scale_range": [
+      0.9,
+      1.1
+    ],
+    "aug_shift_prob": 0.5,
+    "aug_max_shift": 8,
+    "aug_mask_prob": 0.3,
+    "aug_mask_len_range": [
+      4,
+      12
+    ]
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_subject": "s1",
+      "validation_subject": "s4",
+      "train_subjects": "s2,s3,s5",
+      "accuracy": 0.9560439560439561,
+      "macro_precision": 0.963963963963964,
+      "macro_recall": 0.956043956043956,
+      "macro_f1": 0.9555066617772889,
+      "best_epoch": 45,
+      "best_val_loss": 8.85712773653497e-08,
+      "train_time_s": 68.55631320003886,
+      "offline_batched_latency_ms_per_window": 0.1622228571060267,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 455
+    },
+    {
+      "fold": 2,
+      "test_subject": "s2",
+      "validation_subject": "s1",
+      "train_subjects": "s3,s4,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 38,
+      "best_val_loss": 0.0,
+      "train_time_s": 67.45268910005689,
+      "offline_batched_latency_ms_per_window": 0.136128746897568,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 407
+    },
+    {
+      "fold": 3,
+      "test_subject": "s3",
+      "validation_subject": "s1",
+      "train_subjects": "s2,s4,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 18,
+      "best_val_loss": 0.0,
+      "train_time_s": 38.24135720008053,
+      "offline_batched_latency_ms_per_window": 0.12004907829858671,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 434
+    },
+    {
+      "fold": 4,
+      "test_subject": "s4",
+      "validation_subject": "s1",
+      "train_subjects": "s2,s3,s5",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 27,
+      "best_val_loss": 2.6199842295682174e-10,
+      "train_time_s": 51.09067339997273,
+      "offline_batched_latency_ms_per_window": 0.12144602799274584,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 428
+    },
+    {
+      "fold": 5,
+      "test_subject": "s5",
+      "validation_subject": "s4",
+      "train_subjects": "s1,s2,s3",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "best_epoch": 20,
+      "best_val_loss": 7.882295260111345e-08,
+      "train_time_s": 45.179884499986656,
+      "offline_batched_latency_ms_per_window": 0.122429040434648,
+      "latency_device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "n_test_windows": 396
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 0.9912087912087912,
+      "std": 0.017582417582417565,
+      "min": 0.9560439560439561,
+      "max": 1.0
+    },
+    "macro_precision": {
+      "mean": 0.9927927927927929,
+      "std": 0.014414414414414399,
+      "min": 0.963963963963964,
+      "max": 1.0
+    },
+    "macro_recall": {
+      "mean": 0.9912087912087912,
+      "std": 0.01758241758241761,
+      "min": 0.956043956043956,
+      "max": 1.0
+    },
+    "macro_f1": {
+      "mean": 0.9911013323554577,
+      "std": 0.017797335289084424,
+      "min": 0.9555066617772889,
+      "max": 1.0
+    },
+    "offline_batched_latency_ms_per_window": {
+      "mean": 0.13245515014591505,
+      "std": 0.015970259584387927,
+      "min": 0.12004907829858671,
+      "max": 0.1622228571060267
+    },
+    "train_time_s": {
+      "mean": 54.10418348002713,
+      "std": 12.061511253632505,
+      "min": 38.24135720008053,
+      "max": 68.55631320003886
+    }
+  },
+  "confusion_matrix_sum_all_folds": [
+    [
+      428,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      428,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      422,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      421,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      401
+    ]
+  ],
+  "label_names": [
+    "e1",
+    "e3",
+    "e4",
+    "e6",
+    "e8"
+  ]
+}

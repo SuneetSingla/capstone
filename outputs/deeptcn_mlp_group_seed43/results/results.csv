@@ -1,0 +1,6 @@
+fold,test_subject,validation_subject,train_subjects,accuracy,macro_precision,macro_recall,macro_f1,best_epoch,best_val_loss,train_time_s,offline_batched_latency_ms_per_window,latency_device,n_test_windows
+1,s1,s4,"s2,s3,s5",1.0,1.0,1.0,1.0,46,1.2088008497387554e-07,63.32391370006371,0.11718373638219558,NVIDIA GeForce RTX 3050 6GB Laptop GPU,455
+2,s2,s5,"s1,s3,s4",1.0,1.0,1.0,1.0,47,5.382421123929683e-07,67.03239599999506,0.11153562659173472,NVIDIA GeForce RTX 3050 6GB Laptop GPU,407
+3,s3,s4,"s1,s2,s5",1.0,1.0,1.0,1.0,12,4.5817413225395666e-07,27.783689300063998,0.12437949302576243,NVIDIA GeForce RTX 3050 6GB Laptop GPU,434
+4,s4,s1,"s2,s3,s5",1.0,1.0,1.0,1.0,14,0.0003728353101123603,30.50650829996448,0.11812570090318604,NVIDIA GeForce RTX 3050 6GB Laptop GPU,428
+5,s5,s1,"s2,s3,s4",1.0,1.0,1.0,1.0,17,0.0,35.28945519996341,0.0863146463719507,NVIDIA GeForce RTX 3050 6GB Laptop GPU,396

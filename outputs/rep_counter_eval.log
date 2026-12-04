@@ -1,0 +1,46 @@
+INFO loaded 50 recordings (5 subjects x 5 exercises x 2 session files)
+INFO RepCounter resolved: fs=25 Hz, cutoff=0.75 Hz (Nyquist 12.5), min spacing=2.00 s = 50 samples, prominence=0.15 x range, reference=auto/periodicity, detrend=None, segment_length=128, edge_policy=include
+INFO === shipped defaults (in-sample, see docstring) ===
+INFO all                   MAE=0.34  within+/-1=96%  exact=72%  signed=-0.06  exceptions=0
+INFO test.txt              MAE=0.40  within+/-1=92%  exact=72%  signed=-0.08  exceptions=0
+INFO template_session.txt  MAE=0.28  within+/-1=100%  exact=72%  signed=-0.04  exceptions=0
+INFO test.txt (truth 30):
+    e1  e3  e4  e6  e8
+s1  30  30  29  27  30
+s2  30  30  30  30  31
+s3  30  30  30  30  30
+s4  30  30  29  29  30
+s5  30  30  31  32  30
+INFO template_session.txt (truth 9):
+    e1  e3  e4  e6  e8
+s1   9  10  10  10   9
+s2   9   9   9   8   8
+s3   9   9   9   9   9
+s4   9   9   8   9   9
+s5   9   9   9   8   9
+INFO reference channel picked: {'u2_acc_x': 25, 'u2_gyr_z': 9, 'u2_gyr_y': 5, 'u2_gyr_x': 3, 'u2_acc_z': 2, 'u2_mag_z': 2, 'u2_acc_y': 2, 'u2_mag_x': 1, 'u2_mag_y': 1}
+INFO === ablation edge_policy_drop === MAE=1.54 within+/-1=48% exact=2% signed=-1.50
+INFO === ablation channel_low_freq_energy === MAE=4.58 within+/-1=70% exact=28% signed=-4.50
+INFO grid: 200 parameter combinations x 50 recordings
+INFO grid evaluated in 272.1 s
+INFO held-out s1: chosen {'lowpass_cutoff_hz': 0.75, 'min_rep_period_s': 2.0, 'min_prominence_frac': 0.15, 'detrend_window_s': None}  train MAE=0.25  held-out MAE=0.70 within+/-1=90%
+INFO held-out s2: chosen {'lowpass_cutoff_hz': 0.75, 'min_rep_period_s': 2.0, 'min_prominence_frac': 0.15, 'detrend_window_s': None}  train MAE=0.35  held-out MAE=0.30 within+/-1=100%
+INFO held-out s3: chosen {'lowpass_cutoff_hz': 0.75, 'min_rep_period_s': 2.0, 'min_prominence_frac': 0.15, 'detrend_window_s': None}  train MAE=0.42  held-out MAE=0.00 within+/-1=100%
+INFO held-out s4: chosen {'lowpass_cutoff_hz': 0.75, 'min_rep_period_s': 2.0, 'min_prominence_frac': 0.15, 'detrend_window_s': None}  train MAE=0.35  held-out MAE=0.30 within+/-1=100%
+INFO held-out s5: chosen {'lowpass_cutoff_hz': 0.75, 'min_rep_period_s': 2.0, 'min_prominence_frac': 0.15, 'detrend_window_s': None}  train MAE=0.33  held-out MAE=0.40 within+/-1=90%
+INFO === LOSO-selected parameters, pooled held-out === MAE=0.34 within+/-1=96% exact=72% signed=-0.06
+INFO test.txt held-out (truth 30):
+    e1  e3  e4  e6  e8
+s1  30  30  29  27  30
+s2  30  30  30  30  31
+s3  30  30  30  30  30
+s4  30  30  29  29  30
+s5  30  30  31  32  30
+INFO template_session.txt held-out (truth 9):
+    e1  e3  e4  e6  e8
+s1   9  10  10  10   9
+s2   9   9   9   8   8
+s3   9   9   9   9   9
+s4   9   9   8   9   9
+s5   9   9   9   8   9
+INFO written outputs\rep_counter_eval.csv and outputs\rep_counter_eval.json

@@ -1,0 +1,36 @@
+2026-09-24 05:21:05,205 INFO dropping contaminated rep row 285 (s2/e8 label=fast, 11.16 s): rest after the fast block plus start of a stray movement (11.2 s), not a rep
+2026-09-24 05:21:05,207 INFO dropping contaminated rep row 286 (s2/e8 label=fast, 6.28 s): stray movement after the fast block (6.3 s), not a rep
+2026-09-24 05:21:05,208 INFO dropping contaminated rep row 316 (s3/e1 label=low_amp, 1.60 s): small bump between reps (1.6 s, range 0.8 vs ~4.5), not a rep
+2026-09-24 05:21:05,209 INFO dropping contaminated rep row 321 (s3/e1 label=low_amp, 1.76 s): small bump between reps (1.8 s, range 0.9 vs ~4.5), not a rep
+2026-09-24 05:21:05,213 INFO reps after exclusion: 710 (dropped 4); class counts [239, 236, 235]; suspect 0
+2026-09-24 05:21:05,244 INFO threshold_2feat fold 1 (s1): acc=0.571 macroF1=0.580 per-class F1 [0.571, 0.639, 0.53]
+2026-09-24 05:21:05,254 INFO threshold_2feat fold 2 (s2): acc=0.796 macroF1=0.777 per-class F1 [0.797, 0.914, 0.62]
+2026-09-24 05:21:05,266 INFO threshold_2feat fold 3 (s3): acc=0.786 macroF1=0.768 per-class F1 [0.772, 0.961, 0.571]
+2026-09-24 05:21:05,276 INFO threshold_2feat fold 4 (s4): acc=0.678 macroF1=0.674 per-class F1 [0.513, 0.857, 0.651]
+2026-09-24 05:21:05,286 INFO threshold_2feat fold 5 (s5): acc=0.560 macroF1=0.505 per-class F1 [0.689, 0.606, 0.218]
+2026-09-24 05:21:05,348 INFO threshold_2feat: macro-F1 ~66.7% (fold range 50.5..77.7), accuracy ~67.3%, per-class F1 {'correct': 67.9, 'fast': 77.6, 'low_amp': 54.7}
+2026-09-24 05:21:05,367 INFO threshold_feat_exercise fold 1 (s1): acc=0.524 macroF1=0.512 per-class F1 [0.466, 0.515, 0.555]
+2026-09-24 05:21:05,384 INFO threshold_feat_exercise fold 2 (s2): acc=0.803 macroF1=0.791 per-class F1 [0.803, 0.902, 0.667]
+2026-09-24 05:21:05,407 INFO threshold_feat_exercise fold 3 (s3): acc=0.761 macroF1=0.743 per-class F1 [0.745, 0.947, 0.536]
+2026-09-24 05:21:05,430 INFO threshold_feat_exercise fold 4 (s4): acc=0.725 macroF1=0.721 per-class F1 [0.595, 0.864, 0.706]
+2026-09-24 05:21:05,445 INFO threshold_feat_exercise fold 5 (s5): acc=0.560 macroF1=0.499 per-class F1 [0.71, 0.601, 0.185]
+2026-09-24 05:21:05,499 INFO threshold_feat_exercise: macro-F1 ~67.0% (fold range 49.9..79.1), accuracy ~67.0%, per-class F1 {'correct': 68.4, 'fast': 75.5, 'low_amp': 57.1}
+2026-09-24 05:21:05,504 INFO loading raw-length rep slices for DTW (710 reps, 75 templates)
+2026-09-24 05:21:10,152 INFO dtw_subject_templates fold 1 (s1): acc=0.782 macroF1=0.777 per-class F1 [0.86, 0.693, 0.778] {'n_template_fallbacks': 0}
+2026-09-24 05:21:12,194 INFO dtw_subject_templates fold 2 (s2): acc=0.585 macroF1=0.503 per-class F1 [0.607, 0.145, 0.756] {'n_template_fallbacks': 0}
+2026-09-24 05:21:14,620 INFO dtw_subject_templates fold 3 (s3): acc=0.641 macroF1=0.584 per-class F1 [0.725, 0.304, 0.722] {'n_template_fallbacks': 0}
+2026-09-24 05:21:21,458 INFO dtw_subject_templates fold 4 (s4): acc=0.490 macroF1=0.394 per-class F1 [0.424, 0.077, 0.68] {'n_template_fallbacks': 0}
+2026-09-24 05:21:23,454 INFO dtw_subject_templates fold 5 (s5): acc=0.713 macroF1=0.691 per-class F1 [0.678, 0.535, 0.86] {'n_template_fallbacks': 0}
+2026-09-24 05:21:23,506 INFO dtw_subject_templates: macro-F1 ~59.9% (fold range 39.4..77.7), accuracy ~64.2%, per-class F1 {'correct': 65.3, 'fast': 38.8, 'low_amp': 75.6}
+2026-09-24 05:21:36,164 INFO dtw_loso_templates fold 1 (s1): acc=0.510 macroF1=0.459 per-class F1 [0.456, 0.305, 0.615] {'n_template_fallbacks': 0}
+2026-09-24 05:21:47,813 INFO dtw_loso_templates fold 2 (s2): acc=0.571 macroF1=0.541 per-class F1 [0.722, 0.333, 0.567] {'n_template_fallbacks': 0}
+2026-09-24 05:21:54,810 INFO dtw_loso_templates fold 3 (s3): acc=0.530 macroF1=0.461 per-class F1 [0.632, 0.136, 0.614] {'n_template_fallbacks': 0}
+2026-09-24 05:22:03,563 INFO dtw_loso_templates fold 4 (s4): acc=0.631 macroF1=0.629 per-class F1 [0.528, 0.612, 0.748] {'n_template_fallbacks': 0}
+2026-09-24 05:22:11,029 INFO dtw_loso_templates fold 5 (s5): acc=0.507 macroF1=0.463 per-class F1 [0.538, 0.246, 0.606] {'n_template_fallbacks': 0}
+2026-09-24 05:22:11,062 INFO dtw_loso_templates: macro-F1 ~52.1% (fold range 45.9..62.9), accuracy ~55.1%, per-class F1 {'correct': 58.0, 'fast': 35.7, 'low_amp': 62.6}
+2026-09-24 05:22:11,072 INFO ==================== BASELINES ====================
+2026-09-24 05:22:11,072 INFO threshold_2feat            macro-F1 ~66.7%  acc ~67.3%  per-class F1 {'correct': 67.9, 'fast': 77.6, 'low_amp': 54.7}  per-exercise {'e1': 65.7, 'e3': 61.4, 'e4': 69.0, 'e6': 58.9, 'e8': 71.8}
+2026-09-24 05:22:11,073 INFO threshold_feat_exercise    macro-F1 ~67.0%  acc ~67.0%  per-class F1 {'correct': 68.4, 'fast': 75.5, 'low_amp': 57.1}  per-exercise {'e1': 73.5, 'e3': 55.0, 'e4': 60.8, 'e6': 68.8, 'e8': 74.6}
+2026-09-24 05:22:11,073 INFO dtw_subject_templates      macro-F1 ~59.9%  acc ~64.2%  per-class F1 {'correct': 65.3, 'fast': 38.8, 'low_amp': 75.6}  per-exercise {'e1': 57.2, 'e3': 57.4, 'e4': 52.7, 'e6': 69.5, 'e8': 64.3}
+2026-09-24 05:22:11,073 INFO dtw_loso_templates         macro-F1 ~52.1%  acc ~55.1%  per-class F1 {'correct': 58.0, 'fast': 35.7, 'low_amp': 62.6}  per-exercise {'e1': 56.7, 'e3': 56.1, 'e4': 37.1, 'e6': 52.7, 'e8': 57.0}
+2026-09-24 05:22:11,074 INFO written D:\capstone-pted\exercise-recog\outputs\quality\baselines\results
